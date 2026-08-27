@@ -1,0 +1,22 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Obsidian local plugin data & secrets (never commit user data)
+data.json
+
+# Build outputs
+# Uncomment main.js if you only want to build on release CI
+# main.js
+*.tsbuildinfo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Environment & local files
+.env
+.env.local
+*.log

@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-atproto-sync",
+  "name": "AT Proto Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Sync and fetch Bluesky/ATProto posts, replies, threads, custom feeds, lists, bookmarks, and likes as structured Markdown notes.",
+  "author": "Agentic Development",
+  "authorUrl": "https://github.com/romiojoseph/obsidian-atproto-sync",
+  "isDesktopOnly": false
+}

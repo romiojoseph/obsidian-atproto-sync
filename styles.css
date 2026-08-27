@@ -1,0 +1,235 @@
+/* Bluesky Sync Plugin Styles */
+
+.bsky-sync-modal,
+.bsky-fetch-modal {
+	max-width: 600px;
+}
+
+.bsky-llm-banner {
+	font-size: 0.85em;
+	color: var(--text-muted);
+	background: var(--background-secondary-alt);
+	border: 1px solid var(--background-modifier-border);
+	padding: 8px 12px;
+	border-radius: 6px;
+	margin-top: 4px;
+	margin-bottom: 14px;
+	line-height: 1.4;
+}
+
+.bsky-fetch-modal h2 {
+	margin-top: 2px;
+	margin-bottom: 12px;
+}
+
+.bsky-fetch-modal h3 {
+	margin-top: 14px;
+	margin-bottom: 2px;
+}
+
+.bsky-fetch-modal .bsky-help-text {
+	font-size: 0.85em;
+	color: var(--text-muted);
+	margin-top: 2px;
+	margin-bottom: 6px;
+}
+
+.bsky-fetch-modal .setting-item {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	padding: 4px 0;
+	border: none !important;
+	border-top: none !important;
+}
+
+.bsky-fetch-modal .setting-item-info {
+	margin-bottom: 6px;
+}
+
+.bsky-fetch-modal .setting-item-control {
+	display: flex;
+	gap: 8px;
+	width: 100%;
+	justify-content: stretch;
+}
+
+.bsky-fetch-modal .setting-item-control input[type="text"] {
+	flex: 1;
+	width: 100%;
+}
+
+.bsky-sync-status-header {
+	font-size: 1.1em;
+	font-weight: 600;
+	margin-bottom: 12px;
+	padding: 8px 12px;
+	background: var(--background-secondary);
+	border-left: 4px solid var(--interactive-accent);
+}
+
+.bsky-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.bsky-stat-card {
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	padding: 8px 10px;
+	text-align: center;
+}
+
+.bsky-stat-label {
+	font-size: 0.75em;
+	color: var(--text-muted);
+	margin-bottom: 4px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.bsky-stat-value {
+	font-size: 1.3em;
+	font-weight: bold;
+	color: var(--text-normal);
+}
+
+.bsky-log-title {
+	margin-top: 12px;
+	margin-bottom: 6px;
+	font-size: 0.9em;
+	color: var(--text-muted);
+}
+
+.bsky-log-console {
+	background: var(--background-primary-alt);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 6px;
+	padding: 8px 10px;
+	max-height: 140px;
+	overflow-y: auto;
+	font-family: var(--font-monospace);
+	font-size: 0.8em;
+	line-height: 1.4;
+	color: var(--text-normal);
+	margin-bottom: 16px;
+}
+
+.bsky-log-line {
+	margin-bottom: 2px;
+	word-break: break-word;
+}
+
+.bsky-modal-buttons {
+	display: flex;
+	justify-content: flex-end;
+}
+
+.bsky-divider {
+	margin-top: 8px;
+	margin-bottom: 22px;
+	border: 0;
+	border-top: 1px solid var(--background-modifier-border);
+}
+
+.bsky-fetch-status {
+	font-size: 0.85em;
+	color: var(--text-accent);
+	margin-top: 6px;
+	margin-bottom: 8px;
+}
+
+.bsky-fetch-status:empty {
+	display: none;
+	margin: 0;
+	padding: 0;
+	min-height: 0;
+}
+
+.bsky-search-results {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-top: 6px;
+	margin-bottom: 14px;
+	max-height: 180px;
+	overflow-y: auto;
+}
+
+.bsky-actor-card {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px;
+	border-radius: 6px;
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	cursor: pointer;
+	transition: background 0.15s ease;
+}
+
+.bsky-actor-card:hover {
+	background: var(--background-modifier-hover);
+}
+
+.bsky-actor-info {
+	display: flex;
+	flex-direction: column;
+}
+
+.bsky-actor-name {
+	font-weight: 600;
+	font-size: 0.9em;
+}
+
+.bsky-actor-handle {
+	font-size: 0.75em;
+	color: var(--text-muted);
+}
+
+.bsky-selected-card-simple {
+	padding: 10px 14px;
+	background: var(--background-secondary);
+	border-radius: 8px;
+	border: 1px solid var(--interactive-accent);
+	margin-top: 4px;
+	margin-bottom: 14px;
+}
+
+.bsky-selected-card {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	padding: 12px;
+	background: var(--background-secondary);
+	border-radius: 8px;
+	border: 1px solid var(--interactive-accent);
+	margin-bottom: 12px;
+}
+
+.bsky-actor-avatar-lg {
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.bsky-actor-name-lg {
+	font-size: 1.05em;
+	font-weight: bold;
+}
+
+.bsky-actor-handle-lg {
+	font-size: 0.8em;
+	color: var(--text-accent);
+	margin-bottom: 4px;
+}
+
+.bsky-actor-desc {
+	font-size: 0.8em;
+	color: var(--text-normal);
+}
